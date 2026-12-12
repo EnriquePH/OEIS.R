@@ -7,6 +7,11 @@
 [![GitHub stars](https://img.shields.io/github/stars/EnriquePH/OEIS.R?style=social)](https://github.com/EnriquePH/OEIS.R/stargazers)
 <!-- badges: end -->
 
+> **Archived (2026-12-12).** OEIS.R is no longer maintained. Use
+> [oeis.tools](https://CRAN.R-project.org/package=oeis.tools)
+> ([oeistools/oeis-tools-R](https://github.com/oeistools/oeis-tools-R)),
+> on CRAN and based on the OEIS JSON API: `install.packages("oeis.tools")`.
+
 # OEIS.R
 
 <img src="https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/sticker/OEIS.R-sticker.png" align="right" height="200" alt="OEIS.R hexagon sticker"/>

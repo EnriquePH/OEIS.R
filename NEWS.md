@@ -1,3 +1,7 @@
+# OEIS.R (archived)
+
+* Archived on 2026-12-12; superseded by the `oeis.tools` package on CRAN.
+
 # OEIS.R 0.2.0
 
 OEIS redesigned its sequence pages (the old `<tt>`/table-based HTML layout was
