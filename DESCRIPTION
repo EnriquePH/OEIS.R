@@ -12,8 +12,8 @@ Description: Integer sequences from OEIS in R.
     and functions to use data from OEIS in R.
 Depends: R (>= 3.3.3)
 License: MIT + file LICENSE
-URL: https://github.com/EnriquePH/OEIS.R, https://enriqueph.github.io/OEIS.R/
-BugReports: https://github.com/EnriquePH/OEIS.R/issues
+URL: https://github.com/MathOpenTools/OEIS.R, https://mathopentools.github.io/OEIS.R/
+BugReports: https://github.com/MathOpenTools/OEIS.R/issues
 Encoding: UTF-8
 RoxygenNote: 8.0.0
 Imports:

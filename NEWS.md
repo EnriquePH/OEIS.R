@@ -1,6 +1,7 @@
-# OEIS.R (archived)
+# OEIS.R (development version)
 
-* Archived on 2026-12-12; superseded by the `oeis.tools` package on CRAN.
+* Active again, in the MathOpenTools organization
+  (<https://github.com/MathOpenTools/OEIS.R>); it was archived on 2026-12-12.
 
 # OEIS.R 0.2.0
 

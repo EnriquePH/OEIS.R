@@ -9,8 +9,8 @@ authors:
   - family-names: "Pérez Herrero"
     given-names: "Enrique"
     email: energycode.org@gmail.com
-repository-code: "https://github.com/EnriquePH/OEIS.R"
-url: "https://github.com/EnriquePH/OEIS.R"
+repository-code: "https://github.com/MathOpenTools/OEIS.R"
+url: "https://github.com/MathOpenTools/OEIS.R"
 abstract: >-
   Integer sequences from the On-Line Encyclopedia of Integer Sequences
   (OEIS, <https://oeis.org/>) in R. Provides classes and functions to

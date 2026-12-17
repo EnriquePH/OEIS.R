@@ -62,7 +62,7 @@ hammering the server with tight loops over many sequences.
 
 ```{r, eval = FALSE}
 # install.packages("devtools")
-devtools::install_github("EnriquePH/OEIS.R")
+devtools::install_github("MathOpenTools/OEIS.R")
 ```
 
 ## Loading the package

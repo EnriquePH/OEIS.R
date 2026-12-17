@@ -1,20 +1,15 @@
 <!-- badges: start -->
-[![R-CMD-check](https://github.com/EnriquePH/OEIS.R/actions/workflows/R-CMD-check.yml/badge.svg?branch=master)](https://github.com/EnriquePH/OEIS.R/actions/workflows/R-CMD-check.yml)
-[![test-coverage](https://github.com/EnriquePH/OEIS.R/actions/workflows/test-coverage.yml/badge.svg?branch=master)](https://github.com/EnriquePH/OEIS.R/actions/workflows/test-coverage.yml)
-[![pkgdown](https://github.com/EnriquePH/OEIS.R/actions/workflows/pkgdown.yml/badge.svg?branch=master)](https://enriqueph.github.io/OEIS.R/)
-[![codecov](https://codecov.io/gh/EnriquePH/OEIS.R/branch/master/graph/badge.svg)](https://codecov.io/gh/EnriquePH/OEIS.R)
+[![R-CMD-check](https://github.com/MathOpenTools/OEIS.R/actions/workflows/R-CMD-check.yml/badge.svg?branch=main)](https://github.com/MathOpenTools/OEIS.R/actions/workflows/R-CMD-check.yml)
+[![test-coverage](https://github.com/MathOpenTools/OEIS.R/actions/workflows/test-coverage.yml/badge.svg?branch=main)](https://github.com/MathOpenTools/OEIS.R/actions/workflows/test-coverage.yml)
+[![pkgdown](https://github.com/MathOpenTools/OEIS.R/actions/workflows/pkgdown.yml/badge.svg?branch=main)](https://mathopentools.github.io/OEIS.R/)
+[![codecov](https://codecov.io/gh/MathOpenTools/OEIS.R/branch/main/graph/badge.svg)](https://codecov.io/gh/MathOpenTools/OEIS.R)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![GitHub stars](https://img.shields.io/github/stars/EnriquePH/OEIS.R?style=social)](https://github.com/EnriquePH/OEIS.R/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/MathOpenTools/OEIS.R?style=social)](https://github.com/MathOpenTools/OEIS.R/stargazers)
 <!-- badges: end -->
-
-> **Archived (2026-12-12).** OEIS.R is no longer maintained. Use
-> [oeis.tools](https://CRAN.R-project.org/package=oeis.tools)
-> ([oeistools/oeis-tools-R](https://github.com/oeistools/oeis-tools-R)),
-> on CRAN and based on the OEIS JSON API: `install.packages("oeis.tools")`.
 
 # OEIS.R
 
-<img src="https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/sticker/OEIS.R-sticker.png" align="right" height="200" alt="OEIS.R hexagon sticker"/>
+<img src="https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/sticker/OEIS.R-sticker.png" align="right" height="200" alt="OEIS.R hexagon sticker"/>
 
 **Access sequences from the [On-Line Encyclopedia of Integer Sequences (OEIS)](https://oeis.org/) directly from R**
 
@@ -24,13 +19,13 @@ contributed to mathematical discoveries and is cited in over 6000 articles.
 **OEIS.R** brings this data to R in a structured way, making it easy to
 visualize, analyze, and use in mathematical hypotheses or contributions to OEIS.
 
-Full documentation and function reference: <https://enriqueph.github.io/OEIS.R/>
+Full documentation and function reference: <https://mathopentools.github.io/OEIS.R/>
 
 ## Installation
 
 ```r
 # install.packages("devtools")  # if you don't have it
-devtools::install_github("EnriquePH/OEIS.R")
+devtools::install_github("MathOpenTools/OEIS.R")
 ```
 
 ## Quick Start
@@ -63,7 +58,7 @@ OEIS_ggplot(x) +
   labs(title = paste("OEIS", id, "-", OEIS_description(x)))
 ```
 
-![Plot of OEIS sequence A001615, the Dedekind psi function](https://raw.githubusercontent.com/EnriquePH/OEIS.R/master/img/A001615.png)
+![Plot of OEIS sequence A001615, the Dedekind psi function](https://raw.githubusercontent.com/MathOpenTools/OEIS.R/main/img/A001615.png)
 
 ## Main Features
 
@@ -96,7 +91,7 @@ citation("OEIS.R")
 [`CITATION.cff`](CITATION.cff) and gives the same citation in APA/BibTeX.)
 
 To cite an individual OEIS sequence you've fetched (e.g. in a paper), use
-[`OEIS_bibtex()`](https://github.com/EnriquePH/OEIS.R) instead:
+[`OEIS_bibtex()`](https://github.com/MathOpenTools/OEIS.R) instead:
 
 ```r
 x <- OEIS_sequence("A001615")
