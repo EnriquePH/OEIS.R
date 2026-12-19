@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2026 Enrique Pérez Herrero
+
 # .github/workflows/test-coverage.yml
 # Calcula cobertura de tests y la sube a Codecov
 # Basado en ejemplos oficiales de r-lib/actions v2

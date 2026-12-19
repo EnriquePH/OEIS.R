@@ -1,0 +1,28 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2026 Enrique Pérez Herrero
+# REUSE 3.3: licence of the files that cannot carry a header, and of
+# the ones roxygen2 generates (man/, NAMESPACE).
+version = 1
+
+[[annotations]]
+path = [
+    "**.md",
+    "**.Rmd",
+    "man/**",
+    "NAMESPACE",
+    "DESCRIPTION",
+    "LICENSE",
+    ".lintr",
+    ".Rbuildignore",
+    "OEIS.R.Rproj",
+    "CITATION.cff",
+    "img/**",
+    "sticker/*.png",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+    "2017 Enrique Pérez Herrero",
+    "2026 MathOpenTools",
+]
+SPDX-License-Identifier = "MIT"

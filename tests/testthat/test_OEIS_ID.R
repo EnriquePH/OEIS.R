@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2023 Enrique Pérez Herrero
 # test_OEIS_ID.R
 
 skip_if_oeis_unreachable()

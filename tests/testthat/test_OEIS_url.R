@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
 id_error <- "A00005"
 id_ok <- "A000055"
 

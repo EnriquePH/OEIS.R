@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
 # A242310: Ilya Lopatin and Juri-Stepan Gerasimov, May 10 2014
 # A000056: _N. J. A. Sloane_
 # A051419: Paul L. Chessin (pchess(AT)ix.netcom.com)

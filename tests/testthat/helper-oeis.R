@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2026 Enrique Pérez Herrero
 # These tests talk to the live oeis.org, not fixtures. CI runners are
 # occasionally rate-limited or transiently blocked by OEIS's Cloudflare
 # front end, which surfaces as a connection error unrelated to any code

@@ -1,11 +1,6 @@
-#  ----------------------------------------------------------------------------
-#  OEIS.R PACKAGE
-#  Data from The On-Line Encyclopedia of Integer Sequences in R
-#  File: OEIS_formula.R
-#  (c) 2017 - Enrique Pérez Herrero
-#  email: energycode.org@gmail.com
-#  GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
-#  ---------------------------------------------------------------------------
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
 
 #  OEIS_formula
 #' OEIS sequence formula lines from sequence `internal_format`

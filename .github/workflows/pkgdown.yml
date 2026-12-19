@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2026 Enrique Pérez Herrero
+
 # pkgdown.yml
 # Builds the pkgdown documentation site and deploys it to the gh-pages
 # branch, from which GitHub Pages serves it.

@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
+
 # R for travis: see documentation at https://docs.travis-ci.com/user/languages/r
 
 language: R

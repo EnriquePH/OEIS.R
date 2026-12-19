@@ -1,5 +1,8 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2022 Enrique Pérez Herrero
+
 # R-CMD-check.yml
-# Copyright (c) 2017 Enrique Pérez Herrero
 # Workflow derived from https://github.com/r-lib/actions/tree/v2/examples
 # Need help debugging build failures? Start at https://github.com/r-lib/actions#where-to-find-help
 on:
@@ -29,3 +32,7 @@ jobs:
           needs: check
 
       - uses: r-lib/actions/check-r-package@v2
+
+      # REUSE 3.3: every file has its licence and copyright.
+      - name: Check REUSE compliance
+        run: pipx run reuse lint

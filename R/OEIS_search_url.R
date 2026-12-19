@@ -1,11 +1,6 @@
-#  ----------------------------------------------------------------------------
-#  OEIS.R PACKAGE
-#  Data from The On-Line Encyclopedia of Integer Sequences in R
-#  File: OEIS_url_search.R
-#  (c) 2017 - Enrique Pérez Herrero
-#  email: energycode.org@gmail.com
-#  The MIT License (MIT)
-#  ---------------------------------------------------------------------------
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
 
 #' Find url to search in OEIS a given text
 #'

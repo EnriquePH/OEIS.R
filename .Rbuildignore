@@ -17,3 +17,5 @@
 ^\.lintr$
 ^docs$
 ^pkgdown$
+^REUSE\.toml$
+^LICENSES$

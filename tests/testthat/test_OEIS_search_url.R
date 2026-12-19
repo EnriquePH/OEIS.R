@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2023 Enrique Pérez Herrero
 # test_OEIS_search_url
 
 search_txt <- "Numbers n with property that in base 4 representation"

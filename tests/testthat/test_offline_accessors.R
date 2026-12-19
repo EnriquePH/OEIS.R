@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2026 Enrique Pérez Herrero
 # These tests build an OEIS_sequence-shaped object by hand instead of
 # fetching one from oeis.org. Most OEIS_*.OEIS_sequence methods (and a few
 # other functions) are pure lookups/transformations on already-fetched

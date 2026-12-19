@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
 # A126669:		Erroneous version of A126668.
 
 skip_if_oeis_unreachable()

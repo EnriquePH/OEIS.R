@@ -2,6 +2,10 @@
 
 * Active again, in the MathOpenTools organization
   (<https://github.com/MathOpenTools/OEIS.R>); it was archived on 2026-12-12.
+* REUSE 3.3: an SPDX header (MIT) in every source file, `REUSE.toml`
+  for the files that cannot carry one, and `reuse lint` in CI. The old
+  file headers that said GPL-3 were wrong: the package has always been
+  MIT, as `DESCRIPTION` says.
 
 # OEIS.R 0.2.0
 

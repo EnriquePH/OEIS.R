@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: MIT
+# Organization: MathOpenTools
+# Copyright (c) 2017 Enrique Pérez Herrero
 # test_OEIS_web_url
 
 test_that("OEIS_web_url license parameter is FALSE as default", {
