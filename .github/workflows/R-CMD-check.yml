@@ -22,6 +22,11 @@ jobs:
     steps:
       - uses: actions/checkout@v3
 
+      # REUSE 3.3: every file has its licence and copyright. Before the
+      # check, which leaves its output (check/) in the working tree.
+      - name: Check REUSE compliance
+        run: pipx run reuse lint
+
       - uses: r-lib/actions/setup-r@v2
         with:
           use-public-rspm: true
@@ -32,7 +37,3 @@ jobs:
           needs: check
 
       - uses: r-lib/actions/check-r-package@v2
-
-      # REUSE 3.3: every file has its licence and copyright.
-      - name: Check REUSE compliance
-        run: pipx run reuse lint
