@@ -15,13 +15,13 @@ License: MIT + file LICENSE
 URL: https://github.com/MathOpenTools/OEIS.R, https://mathopentools.github.io/OEIS.R/
 BugReports: https://github.com/MathOpenTools/OEIS.R/issues
 Encoding: UTF-8
-RoxygenNote: 8.0.0
 Imports:
    xml2,
    rvest,
    magrittr,
    utils,
    lubridate,
+   readr (>= 2.0.0),
    ggplot2
 Suggests:
     knitr,
@@ -32,4 +32,4 @@ Suggests:
     pkgdown
 VignetteBuilder: knitr
 Roxygen: list(markdown = TRUE)
-Config/roxygen2/version: 8.0.0
+Config/roxygen2/version: 8.1.2

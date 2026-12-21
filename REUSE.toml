@@ -37,7 +37,7 @@ SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 # Minimal home pages written for the tests of OEIS_total_sequences
 [[annotations]]
-path = ["tests/testthat/fixtures/home*.html"]
+path = ["tests/testthat/fixtures/home*.html", "tests/testthat/fixtures/b999999.txt"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Enrique Pérez Herrero"
 SPDX-License-Identifier = "MIT"

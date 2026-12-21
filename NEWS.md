@@ -1,5 +1,8 @@
 # OEIS.R (development version)
 
+* `OEIS_bfile()` downloads the `bfile` once and reads it with **readr**,
+  about twice as fast on large
+  files; **readr** (>= 2.0.0) is a new dependency (#1).
 * Active again, in the MathOpenTools organization
   (<https://github.com/MathOpenTools/OEIS.R>); it was archived on 2026-12-12.
 * REUSE 3.3: an SPDX header (MIT) in every source file, `REUSE.toml`

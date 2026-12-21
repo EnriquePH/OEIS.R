@@ -10,7 +10,8 @@
 #' sequence entry.
 #' @param ID A character string or an object of the class `OEIS_ID`
 #'
-#' @importFrom utils read.table
+#' @details The file is read with **readr**, which is much faster than
+#'   `utils::read.table()` on large `bfile`s.
 #' @md
 #' @return A S3 object of the class `OEIS_bfile` with the following structure:
 #' * __bfile_name__: Name of `bfile`.
@@ -50,17 +51,21 @@ OEIS_bfile.character <- function(ID) {
 #' @method OEIS_bfile OEIS_ID
 #' @export
 OEIS_bfile.OEIS_ID <- function(ID) {
+  . <- NULL
   bfile_url <- OEIS_bfile_url(ID, URL = TRUE)
-  lines <- readLines(bfile_url, warn = FALSE)
-  match_comments <- grepl("#", lines)
-  comments <- lines[match_comments] %>%
+  text <- readr::read_file(bfile_url)
+  # Comment lines are kept apart; readr skips them and the blank lines
+  comments <- regmatches(text,
+                         gregexpr("(?m)^[^\n]*#[^\n]*", text, perl = TRUE)) %>%
+    unlist %>%
+    sub("\r$", "", .) %>%
     char0toNULL
-  data <- lines[!match_comments]
-
-  data <- utils::read.table(text = data,
-                            colClasses = c("integer", "character"),
-                            stringsAsFactors = FALSE)
-  names(data) <- c("n", ID)
+  data <- readr::read_table(I(text),
+                            col_names = c("n", ID),
+                            col_types = "ic",
+                            comment = "#",
+                            progress = FALSE) %>%
+    as.data.frame(stringsAsFactors = FALSE)
   min_n <- min(data["n"])
   max_n <- max(data["n"])
   # S3 class

@@ -1,0 +1,8 @@
+# A fake b-file for offline testing
+# n a(n)
+0 1
+1 1
+
+2   2
+3	3
+4 123456789012345678901234567890
