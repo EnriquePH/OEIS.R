@@ -72,8 +72,9 @@ OEIS_formula.OEIS_xml <- function(x) {
   } else {
     formula %<>%
       strsplit(., "\n") %>%
-      sapply(., trimws) %>%
-      .[. != "", ]
+      unlist %>%
+      trimws %>%
+      .[. != ""]
   }
   formula
 }

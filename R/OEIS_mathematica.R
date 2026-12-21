@@ -69,8 +69,9 @@ OEIS_mathematica.OEIS_xml <- function(x) {
   } else {
     mathematica %<>%
       strsplit(., "\n") %>%
-      sapply(., trimws) %>%
-      .[. != "", ]
+      unlist %>%
+      trimws %>%
+      .[. != ""]
   }
   mathematica
 }

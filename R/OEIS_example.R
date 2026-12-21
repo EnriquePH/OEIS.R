@@ -71,8 +71,9 @@ OEIS_example.OEIS_xml <- function(x) {
   } else {
     example %<>%
       strsplit(., "\n") %>%
-      sapply(., trimws) %>%
-      .[. != "", ]
+      unlist %>%
+      trimws %>%
+      .[. != ""]
   }
   example
 }

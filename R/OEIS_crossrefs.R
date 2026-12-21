@@ -110,8 +110,10 @@ OEIS_seqs_in_context.character <- function(x) {
 #' @method OEIS_seqs_in_context OEIS_internal
 #' @export
 OEIS_seqs_in_context.OEIS_internal <- function(x) {
+  # the internal format has no such line: read it from the HTML page
   x %>%
     OEIS_ID %>%
+    OEIS_xml %>%
     OEIS_seqs_in_context
 }
 
@@ -174,8 +176,10 @@ OEIS_seqs_adjacent.character <- function(x) {
 #' @method OEIS_seqs_adjacent OEIS_internal
 #' @export
 OEIS_seqs_adjacent.OEIS_internal <- function(x) {
+  # the internal format has no such line: read it from the HTML page
   x %>%
     OEIS_ID %>%
+    OEIS_xml %>%
     OEIS_seqs_adjacent
 }
 

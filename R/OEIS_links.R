@@ -70,7 +70,9 @@ OEIS_links.OEIS_xml <- function(x) {
   } else {
     lnks %<>%
       strsplit(., "\n") %>%
-      .[. != "", ]
+      unlist %>%
+      trimws %>%
+      .[. != ""]
   }
   lnks
 }

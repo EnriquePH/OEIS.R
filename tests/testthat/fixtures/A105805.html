@@ -1,0 +1,488 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A105805 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A105805"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()">
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA105805" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A105805 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A105805
+                    
+                </div>
+                <div class=seqname>
+                    Irregular triangle read by rows: T(n,k) is the Dyson's rank of the k-th partition of n in Abramowitz-Stegun order.
+                    
+                    
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        11
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>0, 1, -1, 2, 0, -2, 3, 1, 0, -1, -3, 4, 2, 1, 0, -1, -2, -4, 5, 3, 2, 1, 1, 0, -1, -1, -2, -3, -5, 6, 4, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2, -3, -4, -6, 7, 5, 4, 3, 2, 3, 2, 1, 1, 0, 1, 0, -1, -1, -2, -1, -2, -3, -3, -4, -5, -7, 8, 6, 5, 4, 3, 4, 3, 2, 1, 2, 1, 0, 2, 1, 0, 0, -1, -1, 0, -1, -2, -2, -3, -2, -3, -4, -4, -5, -6, -8, 9, 7, 6, 5, 4, 3, 5, 4, 3</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A105805/list">list</a>;
+                
+                
+                
+                    <a href="/A105805/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A105805+-id:A105805">refs</a>;
+                <a href="/A105805/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A105805">history</a>;
+                
+                <a href="/search?q=id:A105805&fmt=text">text</a>;
+                <a href="/A105805/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>1,4</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>The rank of a partition is the largest part minus the number of parts.</div>
+                             
+                                 <div class=sectline>Row lengths give <a href="/A000041" title="a(n) is the number of partitions of n (the partition numbers).">A000041</a>, n &gt;= 1.</div>
+                             
+                                 <div class=sectline>Just for n &lt;= 6, row n is antisymmetric due to conjugation of partitions (see links under <a href="/A105806" title="Triangle of number of partitions of n with nonnegative Dyson rank r=0,1,...,n-1.">A105806</a>): a(n, p(n)-(k-1)) = a(n,k), k = 1..floor(p(n)/2). [Comment corrected by <a href="/wiki/User:Franklin_T._Adams-Watters">Franklin T. Adams-Watters</a>, Jan 17 2006]</div>
+                             
+                                 <div class=sectline>First differs from <a href="/A330368" title="Irregular triangle read by rows in which row n lists the ranks of the partitions of n in nonincreasing order.">A330368</a> at a(49) = T(7,5). - <a href="/wiki/User:Omar_E._Pol">Omar E. Pol</a>, Dec 31 2019</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/A105805/b105805.txt">Table of n, a(n) for n=1..105.</a></div>
+                             
+                                 <div class=sectline>M. Abramowitz and I. A. Stegun, eds., <a href="http://www.convertit.com/Go/ConvertIt/Reference/AMS55.ASP">Handbook of Mathematical Functions</a>, National Bureau of Standards Applied Math. Series 55, Tenth Printing, 1972, pp. 831-2.</div>
+                             
+                                 <div class=sectline>Freeman J. Dyson, <a href="https://www.jstor.org/stable/2304400">Problems for solution nr. 4261</a>, Am. Math. Month. 54 (1947) 418.</div>
+                             
+                                 <div class=sectline>Wolfdieter Lang, <a href="/A105805/a105805.txt">First 16 rows</a>.</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>FORMULA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a(n,k) = <a href="/A049085" title="Irregular table T(n,k) = maximal part of the k-th partition of n, when listed in Abramowitz-Stegun order (as in A036043).">A049085</a>(n,k) - <a href="/A036043" title="Irregular triangle read by rows: row n (n &gt;= 0) gives number of parts in all partitions of n (in Abramowitz and Stegun order).">A036043</a>(n,k). - <a href="/wiki/User:Alford_Arnold">Alford Arnold</a>, Aug 02 2010</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Triangle begins:</div>
+                             
+                                 <div class=sectline>  [0];</div>
+                             
+                                 <div class=sectline>  [1, -1];</div>
+                             
+                                 <div class=sectline>  [2,  0, -2];</div>
+                             
+                                 <div class=sectline>  [3,  1,  0, -1, -3];</div>
+                             
+                                 <div class=sectline>  [4,  2,  1,  0, -1, -2, -4];</div>
+                             
+                                 <div class=sectline>  [5,  3,  2,  1,  1,  0, -1, -1, -2, -3, -5];</div>
+                             
+                                 <div class=sectline>  ...</div>
+                             
+                                 <div class=sectline>Row 3 for partitions of 3 in the mentioned order: 3,(1,2),1^3 with ranks 2,0,-2.</div>
+                             
+                                 <div class=sectline>From <a href="/wiki/User:Wolfdieter_Lang">Wolfdieter Lang</a>, Jul 18 2013: (Start)</div>
+                             
+                                 <div class=sectline>Row n = 7 is [6, 4, 3, 2, 2, 1, 0 , 0, 0, -1, -2, -2, -3, -4, -6].</div>
+                             
+                                 <div class=sectline>This is also antisymmetric, but by accident, because a(7,7) = 0 for the partition (1,3^2), conjugate to (2^2,3) with a(7,8) = 0, and a(7,9) = 0 for (1^3,4) which is self-conjugate.</div>
+                             
+                                 <div class=sectline>Row n=8 (see the link) is no longer antisymmetric. See the <a href="/wiki/User:Franklin_T._Adams-Watters">Franklin T. Adams-Watters</a> correction above. (End)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MAPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline># ASPrts is implemented in <a href="/A119441" title="Triangle T(n,k) read by rows: product of A000041(a_i) over all parts a_i of the k-th partition of n listed in Abramowitz and...">A119441</a></div>
+                             
+                                 <div class=sectline><a href="/A105805" title="Irregular triangle read by rows: T(n,k) is the Dyson's rank of the k-th partition of n in Abramowitz-Stegun order.">A105805</a> := proc(n, k)</div>
+                             
+                                 <div class=sectline>    local pi;</div>
+                             
+                                 <div class=sectline>    pi := ASPrts(n)[k] ;</div>
+                             
+                                 <div class=sectline>    max(op(pi))-nops(pi) ;</div>
+                             
+                                 <div class=sectline>end proc:</div>
+                             
+                                 <div class=sectline>for n from 1 do</div>
+                             
+                                 <div class=sectline>    for k from 1 to <a href="/A000041" title="a(n) is the number of partitions of n (the partition numbers).">A000041</a>(n) do</div>
+                             
+                                 <div class=sectline>        printf(&quot;%d, &quot;, <a href="/A105805" title="Irregular triangle read by rows: T(n,k) is the Dyson's rank of the k-th partition of n in Abramowitz-Stegun order.">A105805</a>(n, k)) ;</div>
+                             
+                                 <div class=sectline>    end do:</div>
+                             
+                                 <div class=sectline>    printf(&quot;\n&quot;) ;</div>
+                             
+                                 <div class=sectline>end do: # <a href="/wiki/User:R._J._Mathar">R. J. Mathar</a>, Jul 17 2013</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Cf. <a href="/A000041" title="a(n) is the number of partitions of n (the partition numbers).">A000041</a>, <a href="/A036043" title="Irregular triangle read by rows: row n (n &gt;= 0) gives number of parts in all partitions of n (in Abramowitz and Stegun order).">A036043</a>, <a href="/A049085" title="Irregular table T(n,k) = maximal part of the k-th partition of n, when listed in Abramowitz-Stegun order (as in A036043).">A049085</a>, <a href="/A209616" title="Sum of positive Dyson's ranks of all partitions of n.">A209616</a> (sum of positive ranks), <a href="/A330368" title="Irregular triangle read by rows in which row n lists the ranks of the partitions of n in nonincreasing order.">A330368</a> (another version).</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A360174" title="Triangle read by rows. T(n, k) = (k + 1) * abs(Stirling1(n, k)).">A360174</a> <a href="/A089596" title="G.f.: (1+2*x^3+3*x^6+x^8+6*x^9+2*x^11+9*x^12+x^14+10*x^15+x^16+9*x^18+2*x^19 +6*x^21 +x^22+3*x^24+2*x^27+x^30) / ((1-x^5)^2*...">A089596</a> <a href="/A319876" title="Irregular triangle read by rows where T(n,k) is the number of permutations of {1,...,n} whose action on 2-element subsets of...">A319876</a> * <a href="/A330368" title="Irregular triangle read by rows in which row n lists the ranks of the partitions of n in nonincreasing order.">A330368</a> <a href="/A194547" title="Triangle read by rows: T(n,k) = Dyson's rank of the k-th partition of n, with partitions in lexicographic order.">A194547</a> <a href="/A257570" title="Rectangular array, read by antidiagonals: d(h,k) = distance between h and k in the tree at A232558, for h &gt;=0, k &gt;= 0.">A257570</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A105802" title="Smallest m such that the m-th Fibonacci number has exactly n divisors that are also Fibonacci numbers.">A105802</a> <a href="/A105803" title="Self-describing sequence: 4 composite numbers, then 6 prime numbers, then 8 composites, then 9 primes, then 11 composites, etc.">A105803</a> <a href="/A105804" title="a(n)=F(n-1)a(n-1)+F(n)a(n-2), where F = A000045 (Fibonacci numbers), a(0)=0, a(1)=1.">A105804</a> * <a href="/A105806" title="Triangle of number of partitions of n with nonnegative Dyson rank r=0,1,...,n-1.">A105806</a> <a href="/A105807" title="Incorrect version of A209616.">A105807</a> <a href="/A105808" title="Slowest increasing and self-describing sequence: first 2 digits are prime digits, followed by 3 composite digits, then 4 pri...">A105808</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="sequence contains negative numbers">sign</span>,<span title="it is very easy to produce terms of sequence">easy</span>,<span title="an irregular (or funny-shaped) array of numbers made into a sequence by reading it row by row">tabf</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:Wolfdieter_Lang">Wolfdieter Lang</a>, Apr 28 2005</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXTENSIONS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Name clarified by <a href="/wiki/User:Omar_E._Pol">Omar E. Pol</a>, Dec 31 2019</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 21 17:29 EST 2026.  Contains 403040 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6da56a8ef1b8038',t:'MTc5Nzg5MjMwMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6da56a8ef1b8038',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

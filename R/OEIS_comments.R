@@ -70,8 +70,9 @@ OEIS_comments.OEIS_xml <- function(x) {
   } else {
     example %<>%
       strsplit(., "\n") %>%
-      sapply(., trimws) %>%
-      .[. != "", ]
+      unlist %>%
+      trimws %>%
+      .[. != ""]
   }
   example
 }

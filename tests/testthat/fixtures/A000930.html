@@ -1,0 +1,851 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<html>
+  
+  <head>
+  
+  <link rel="stylesheet" href="/styles.css?v=20261212">
+  <meta name="format-detection" content="telephone=no">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <meta name=viewport content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="OEIS,integer sequences,Sloane" />
+  
+  
+  
+  <title>A000930 - OEIS</title>
+  <link rel="search" type="application/opensearchdescription+xml" title="OEIS" href="/oeis.xml">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20260826">
+  <link rel="icon" sizes="16x16 32x32 48x48" href="/favicon.ico?v=20260826">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20260826">
+  <script>
+  var myURL = "\/A000930"
+  function redir() {
+      var host = document.location.hostname;
+      if(host != "oeis.org" && host != "edit.oeis.org" && host != "127.0.0.1" && !/^([0-9.]+)$/.test(host) && host != "localhost" && host != "edit.localhost" && host != "localhost.localdomain") {
+          document.location = "https"+":"+"//"+"oeis"+".org/" + myURL;
+      }
+  }
+  function sf() {
+      if(document.location.pathname == "/" && document.f) document.f.q.focus();
+  }
+  </script>
+  </head>
+  <body bgcolor=#ffffff onload="redir();sf()">
+    <div class=loginbar>
+      <div class=login>
+      
+        <a href="/login?redirect=%2FA000930" rel="nofollow">login</a>
+      
+      </div>
+    </div>
+
+    <div class=center><div class=top>
+    <center>
+    <div class=donors>
+    The OEIS is supported by <a href="http://oeisf.org/#DONATE">the many generous donors to the OEIS Foundation</a>.
+    </div>
+
+    <div class=banner>
+    <a href="/"><picture>
+    <source media="(min-width: 830px)" srcset="/oeis-banner-wide.png 1x, /oeis-banner-wide@2x.png 2x" width="918" height="129">
+    <img class=banner border="0" width="540" height="129" src="/oeis-banner.png" srcset="/oeis-banner.png 1x, /oeis-banner@2x.png 2x" alt="A000930 - OEIS">
+    </picture></a>
+    </div>
+
+    
+    
+    
+    <div class="motdbox" style="justify-content: center;">
+        
+        <div class="motd">
+            <p>Year-end appeal: Please make a donation to the OEIS Foundation
+            to support ongoing development and maintenance of the OEIS.
+            We are now in our 62nd year, we have over 400,000 sequences,
+            and we’ve reached 13,400 citations (which often say “discovered thanks to the OEIS”).</p>
+        </div>
+        <div class="donate">
+            <div id="donate-button-container">
+                <div id="donate-button"></div>
+                <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+                <script>
+                PayPal.Donation.Button({
+                env:'production',
+                hosted_button_id:'SVPGSDDCJ734A',
+                image: {
+                src:'https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif',
+                alt:'Donate with PayPal button',
+                title:'PayPal - The safer, easier way to pay online!',
+                }
+                }).render('#donate-button');
+                </script>
+            </div>
+            <a href="https://oeisf.org/donate/"> <strong>Other ways to Give</strong> </a>
+        </div>
+        
+    </div>
+    
+    </center>
+    </div></div>
+
+    <div class=center><div class=pagebody>
+      
+    
+    <div class=searchbarcenter>
+        <form name=f action="/search" method="GET">
+            <div class=searchbargreet>
+                <div class=searchbar>
+                    <div class=searchq>
+                        <input class=searchbox maxLength=1024 name=q value="" title="Search Query">
+                        
+                        
+                        
+                        
+                    </div>
+                    <div class=searchsubmit>
+                        <input type=submit value="Search" name=go>
+                    </div>
+                    <div class=hints>
+                        <span class=hints><a href="/hints.html">Hints</a></span>
+                    </div>
+                </div>
+                <div class=searchgreet>
+                    (Greetings from <a href="/welcome">The On-Line Encyclopedia of Integer Sequences</a>!)
+                </div>
+            </div>
+        </form>
+    </div>
+
+    <div class=sequence>
+        <div class=space1></div>
+        <div class=line></div>
+        
+        <div class=seqhead>
+            <div class=seqnumname>
+                <div class=seqnum>
+                    
+                        A000930
+                    
+                </div>
+                <div class=seqname>
+                    Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).
+                    
+                    <br><font size=-1>(Formerly M0571 N0207)</font>
+                </div>
+            </div>
+            
+            <div class=scorerefs>
+                        
+                        315
+            </div>
+        </div>
+        
+            
+    
+    
+    <div>
+        <div class=seqdatabox>
+            <div class=seqdata>1, 1, 1, 2, 3, 4, 6, 9, 13, 19, 28, 41, 60, 88, 129, 189, 277, 406, 595, 872, 1278, 1873, 2745, 4023, 5896, 8641, 12664, 18560, 27201, 39865, 58425, 85626, 125491, 183916, 269542, 395033, 578949, 848491, 1243524, 1822473, 2670964, 3914488, 5736961, 8407925</div>
+            
+                <div class=seqdatalinks>
+                (<a href="/A000930/list">list</a>;
+                
+                
+                
+                    <a href="/A000930/graph">graph</a>;
+                
+                <a rel=nofollow href="/search?q=A000930+-id:A000930">refs</a>;
+                <a href="/A000930/listen">listen</a>;
+                <a rel=nofollow href="/history?seq=A000930">history</a>;
+                
+                <a href="/search?q=id:A000930&fmt=text">text</a>;
+                <a href="/A000930/internal">internal format</a>)
+                </div>
+            
+        </div>
+    </div>
+    <div class=entry>
+        
+            
+        
+            
+        
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>OFFSET</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>0,4</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>COMMENTS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Named after a 14th-century Indian mathematician. [The sequence first appeared in the book &quot;Ganita Kaumudi&quot; (1356) by the Indian mathematician Narayana Pandita (c. 1340 - c. 1400). - <a href="/wiki/User:Amiram_Eldar">Amiram Eldar</a>, Apr 15 2021]</div>
+                             
+                                 <div class=sectline>Number of compositions of n into parts 1 and 3. - <a href="/wiki/User:Joerg_Arndt">Joerg Arndt</a>, Jun 25 2011</div>
+                             
+                                 <div class=sectline>A Lamé sequence of higher order.</div>
+                             
+                                 <div class=sectline>Could have begun 1,0,0,1,1,1,2,3,4,6,9,... (<a href="/A078012" title="a(n) = a(n-1) + a(n-3) for n &gt;= 3, with a(0) = 1, a(1) = a(2) = 0. This recurrence can also be used to define a(n) for n &lt; 0.">A078012</a>) but that would spoil many nice properties.</div>
+                             
+                                 <div class=sectline>Number of tilings of a 3 X n rectangle with straight trominoes.</div>
+                             
+                                 <div class=sectline>Number of ways to arrange n-1 tatami mats in a 2 X (n-1) room such that no 4 meet at a point. For example, there are 6 ways to cover a 2 X 5 room, described by 11111, 2111, 1211, 1121, 1112, 212.</div>
+                             
+                                 <div class=sectline>Equivalently, number of compositions (ordered partitions) of n-1 into parts 1 and 2 with no two 2's adjacent. E.g., there are 6 such ways to partition 5, namely 11111, 2111, 1211, 1121, 1112, 212, so a(6) = 6. [Minor edit by <a href="/wiki/User:Keyang_Li">Keyang Li</a>, Oct 10 2020]</div>
+                             
+                                 <div class=sectline>This comment covers a family of sequences which satisfy a recurrence of the form a(n) = a(n-1) + a(n-m), with a(n) = 1 for n = 0...m-1. The generating function is 1/(1-x-x^m). Also a(n) = Sum_{i=0..floor(n/m)} binomial(n-(m-1)*i, i). This family of binomial summations or recurrences gives the number of ways to cover (without overlapping) a linear lattice of n sites with molecules that are m sites wide. Special case: m=1: <a href="/A000079" title="Powers of 2: a(n) = 2^n.">A000079</a>; m=4: <a href="/A003269" title="a(n) = a(n-1) + a(n-4) with a(0) = 0, a(1) = a(2) = a(3) = 1.">A003269</a>; m=5: <a href="/A003520" title="a(n) = a(n-1) + a(n-5); a(0) = ... = a(4) = 1.">A003520</a>; m=6: <a href="/A005708" title="a(n) = a(n-1) + a(n-6), with a(i) = 1 for i = 0..5.">A005708</a>; m=7: <a href="/A005709" title="a(n) = a(n-1) + a(n-7), with a(i) = 1 for i = 0..6.">A005709</a>; m=8: <a href="/A005710" title="a(n) = a(n-1) + a(n-8), with a(i) = 1 for i = 0..7.">A005710</a>.</div>
+                             
+                                 <div class=sectline>a(n+2) is the number of n-bit 0-1 sequences that avoid both 00 and 010. - <a href="/wiki/User:David_Callan">David Callan</a>, Mar 25 2004 [This can easily be proved by the Cluster Method - see for example the Noonan-Zeilberger article. - <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Aug 29 2013]</div>
+                             
+                                 <div class=sectline>a(n-4) is the number of n-bit sequences that start and end with 0 but avoid both 00 and 010. For n &gt;= 6, such a sequence necessarily starts 011 and ends 110; deleting these 6 bits is a bijection to the preceding item. - <a href="/wiki/User:David_Callan">David Callan</a>, Mar 25 2004</div>
+                             
+                                 <div class=sectline>Also number of compositions of n+1 into parts congruent to 1 mod m. Here m=3, <a href="/A003269" title="a(n) = a(n-1) + a(n-4) with a(0) = 0, a(1) = a(2) = a(3) = 1.">A003269</a> for m=4, etc. - <a href="/wiki/User:Vladeta_Jovovic">Vladeta Jovovic</a>, Feb 09 2005</div>
+                             
+                                 <div class=sectline>Row sums of Riordan array (1/(1-x^3), x/(1-x^3)). - <a href="/wiki/User:Paul_Barry">Paul Barry</a>, Feb 25 2005</div>
+                             
+                                 <div class=sectline>Row sums of Riordan array (1,x(1+x^2)). - <a href="/wiki/User:Paul_Barry">Paul Barry</a>, Jan 12 2006</div>
+                             
+                                 <div class=sectline>Starting with offset 1 = row sums of triangle <a href="/A145580" title="Eigentriangle, row sums = A000930.">A145580</a>. - <a href="/wiki/User:Gary_W._Adamson">Gary W. Adamson</a>, Oct 13 2008</div>
+                             
+                                 <div class=sectline>Number of digits in <a href="/A061582" title="a(1) = 1, a(n) = number obtained by replacing each digit of a(n-1) with three times its value.">A061582</a>. - <a href="/wiki/User:Dmitry_Kamenetsky">Dmitry Kamenetsky</a>, Jan 17 2009</div>
+                             
+                                 <div class=sectline>From <a href="/wiki/User:Jon_Perry">Jon Perry</a>, Nov 15 2010: (Start)</div>
+                             
+                                 <div class=sectline>The family a(n) = a(n-1) + a(n-m) with a(n)=1 for n=0..m-1 can be generated by considering the sums (<a href="/A102547" title="Triangle read by rows, formed from antidiagonals of the antidiagonals (A011973) of Pascal's triangle (A007318).">A102547</a>):</div>
+                             
+                                 <div class=sectline>1 1 1 1 1 1 1 1 1  1  1  1  1</div>
+                             
+                                 <div class=sectline>      1 2 3 4 5 6  7  8  9  10</div>
+                             
+                                 <div class=sectline>            1 3 6  10 15 21 28</div>
+                             
+                                 <div class=sectline>                   1  4  10 20</div>
+                             
+                                 <div class=sectline>                            1</div>
+                             
+                                 <div class=sectline>------------------------------</div>
+                             
+                                 <div class=sectline>1 1 1 2 3 4 6 9 13 19 28 41 60</div>
+                             
+                                 <div class=sectline>with (in this case 3) leading zeros added to each row.</div>
+                             
+                                 <div class=sectline>(End)</div>
+                             
+                                 <div class=sectline>Number of pairs of rabbits existing at period n generated by 1 pair. All pairs become fertile after 3 periods and generate thereafter a new pair at all following periods. - <a href="/wiki/User:Carmine_Suriano">Carmine Suriano</a>, Mar 20 2011</div>
+                             
+                                 <div class=sectline>The compositions of n in which each natural number is colored by one of p different colors are called p-colored compositions of n. For n&gt;=3, 2*a(n-3) equals the number of 2-colored compositions of n with all parts &gt;= 3, such that no adjacent parts have the same color. - <a href="/wiki/User:Milan_Janjic">Milan Janjic</a>, Nov 27 2011</div>
+                             
+                                 <div class=sectline>For n&gt;=2, row sums of Pascal's triangle (<a href="/A007318" title="Pascal's triangle read by rows: C(n,k) = binomial(n,k) = n!/(k!*(n-k)!), 0 &lt;= k &lt;= n.">A007318</a>) with triplicated diagonals. - <a href="/wiki/User:Vladimir_Shevelev">Vladimir Shevelev</a>, Apr 12 2012</div>
+                             
+                                 <div class=sectline>Pisano period lengths of the sequence read mod m, m &gt;= 1: 1, 7, 8, 14, 31, 56, 57, 28, 24, 217, 60, 56, 168, ... (<a href="/A271953" title="a(n) is the period of A000930 modulo n.">A271953</a>) If m=3, for example, the remainder sequence becomes 1, 1, 1, 2, 0, 1, 0, 0, 1, 1, 1, 2, 0, 1, 0, 0, 1, 1, 1, 2, 0, 1, 0, 0, 1, 1, 1, 2, 0, 1, 0, 0, 1, 1, ... with a period of length 8. - <a href="/wiki/User:R._J._Mathar">R. J. Mathar</a>, Oct 18 2012</div>
+                             
+                                 <div class=sectline>Diagonal sums of triangle <a href="/A011973" title="Irregular triangle read by rows: T(n,k) = binomial(n-k, k), n &gt;= 0, 0 &lt;= k &lt;= floor(n/2); or, coefficients of (one version o...">A011973</a>. - <a href="/wiki/User:John_Molokach">John Molokach</a>, Jul 06 2013</div>
+                             
+                                 <div class=sectline>&quot;In how many ways can a kangaroo jump through all points of the integer interval [1,n+1] starting at 1 and ending at n+1, while making hops that are restricted to {-1,1,2}? (The OGF is the rational function 1/(1 - z - z^3) corresponding to <a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a>.)&quot; [Flajolet and Sedgewick, p. 373] - <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Aug 29 2013</div>
+                             
+                                 <div class=sectline>a(n) is the number of length n binary words in which the length of every maximal run of consecutive 0's is a multiple of 3. a(5) = 4 because we have: 00011, 10001, 11000, 11111. - <a href="/wiki/User:Geoffrey_Critzer">Geoffrey Critzer</a>, Jan 07 2014</div>
+                             
+                                 <div class=sectline>a(n) is the top left entry of the n-th power of the 3X3 matrix [1, 0, 1; 1, 0, 0; 0, 1, 0] or of the 3 X 3 matrix [1, 1, 0; 0, 0, 1; 1, 0, 0]. - <a href="/wiki/User:R._J._Mathar">R. J. Mathar</a>, Feb 03 2014</div>
+                             
+                                 <div class=sectline>a(n-3) is the top left entry of the n-th power of any of the 3 X 3 matrices [0, 1, 0; 0, 1, 1; 1, 0, 0], [0, 0, 1; 1, 1, 0; 0, 1, 0], [0, 1, 0; 0, 0, 1; 1, 0, 1] or [0, 0, 1; 1, 0, 0; 0, 1, 1]. - <a href="/wiki/User:R._J._Mathar">R. J. Mathar</a>, Feb 03 2014</div>
+                             
+                                 <div class=sectline>Counts closed walks of length (n+3) on a unidirectional triangle, containing a loop at one of remaining vertices. - <a href="/wiki/User:David_Neil_McGrath">David Neil McGrath</a>, Sep 15 2014</div>
+                             
+                                 <div class=sectline>a(n+2) equals the number of binary words of length n, having at least two zeros between every two successive ones. - <a href="/wiki/User:Milan_Janjic">Milan Janjic</a>, Feb 07 2015</div>
+                             
+                                 <div class=sectline>a(n+1)/a(n) tends to x = 1.465571... (decimal expansion given in <a href="/A092526" title="Decimal expansion of (2/3)*cos( (1/3)*arccos(29/2) ) + 1/3, the real root of x^3 - x^2 - 1.">A092526</a>) in the limit n -&gt; infinity. This is the real solution of x^3 - x^2 -1 = 0. See also the formula by <a href="/wiki/User:Benoit_Cloitre">Benoit Cloitre</a>, Nov 30 2002. - <a href="/wiki/User:Wolfdieter_Lang">Wolfdieter Lang</a>, Apr 24 2015</div>
+                             
+                                 <div class=sectline>a(n+2) equals the number of subsets of {1,2,..,n} in which any two elements differ by at least 3. - <a href="/wiki/User:Robert_FERREOL">Robert FERREOL</a>, Feb 17 2016</div>
+                             
+                                 <div class=sectline>Let T* be the infinite tree with root 0 generated by these rules: if p is in T*, then p+1 is in T* and x*p is in T*. Let g(n) be the set of nodes in the n-th generation, so that g(0) = {0}, g(1) = {1}, g(2) = {2,x}, g(3) = {3,2x,x+1,x^2}, etc. Let T(r) be the tree obtained by substituting r for x. If a positive integer N such that r = N^(1/3) is not an integer, then the number of (not necessarily distinct) integers in g(n) is <a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a>(n), for n &gt;= 1. (See <a href="/A274142" title="Number of integers in n-th generation of tree T(1/2) defined in Comments.">A274142</a>.) - <a href="/wiki/User:Clark_Kimberling">Clark Kimberling</a>, Jun 13 2016</div>
+                             
+                                 <div class=sectline>a(n-3) is the number of compositions of n excluding 1 and 2, n &gt;= 3. - <a href="/wiki/User:Gregory_L._Simay">Gregory L. Simay</a>, Jul 12 2016</div>
+                             
+                                 <div class=sectline>Antidiagonal sums of array <a href="/A277627" title="Square array read by antidiagonals downwards: T(n,k), n&gt;=0, k&gt;=0, in which column 0 is equal to A057427: 0, 1, 1, 1, ..., an...">A277627</a>. - <a href="/wiki/User:Paul_Curtz">Paul Curtz</a>, May 16 2019</div>
+                             
+                                 <div class=sectline>a(n+1) is the number of multus bitstrings of length n with no runs of 3 ones. - <a href="/wiki/User:Steven_Finch">Steven Finch</a>, Mar 25 2020</div>
+                             
+                                 <div class=sectline>Suppose we have a(n) samples, exactly one of which is positive. Assume the cost for testing a mix of k samples is 3 if one of the samples is positive (but you will not know which sample was positive if you test more than 1) and 1 if none of the samples is positive. Then the cheapest strategy for finding the positive sample is to have a(n-3) undergo the first test and then continue with testing either a(n-4) if none were positive or with a(n-6) otherwise. The total cost of the tests will be n. - <a href="/wiki/User:Ruediger_Jehn">Ruediger Jehn</a>, Dec 24 2020</div>
+                             
+                                 <div class=sectline>Let T be the 3-element poset consisting of a 2-element chain and an isolated point. a(n) counts the n-element ordinal sums whose summands are singletons or copies of T; by uniqueness of ordinal decomposition these are the compositions of n into parts 1 and 3. Every non-chain member has balance constant 1/3, so a(n)-1 counts those posets. Exhaustive computation finds no other equality cases for n &lt;= 14; the general case is open. - <a href="/wiki/User:Anish_Gupta">Anish Gupta</a>, Aug 01 2026</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>REFERENCES</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>A. T. Benjamin and J. J. Quinn, Proofs that really count: the art of combinatorial proof, M.A.A., 2003, id. 8,80.</div>
+                             
+                                 <div class=sectline>R. K. Guy, &quot;Anyone for Twopins?&quot; in D. A. Klarner, editor, The Mathematical Gardner. Prindle, Weber and Schmidt, Boston, 1981, pp. 2-15. [See p. 12, line 3]</div>
+                             
+                                 <div class=sectline>H. Langman, Play Mathematics. Hafner, NY, 1962, p. 13.</div>
+                             
+                                 <div class=sectline>David Sankoff and Lani Haque, Power Boosts for Cluster Tests, in Comparative Genomics, Lecture Notes in Computer Science, Volume 3678/2005, Springer-Verlag. - <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Jul 09 2009</div>
+                             
+                                 <div class=sectline>N. J. A. Sloane, A Handbook of Integer Sequences, Academic Press, 1973 (includes this sequence).</div>
+                             
+                                 <div class=sectline>N. J. A. Sloane and Simon Plouffe, The Encyclopedia of Integer Sequences, Academic Press, 1995 (includes this sequence).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                     
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>LINKS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Harvey P. Dale and T. D. Noe, <a href="/A000930/b000930.txt">Table of n, a(n) for n = 0..5000</a> [The first 500 terms were computed by T. D. Noe]</div>
+                             
+                                 <div class=sectline>Gene Abrams, Stefan Erickson, and Cristóbal Gil Canto, <a href="https://arxiv.org/abs/1712.06480">Leavitt path algebras of Cayley graphs C_n^j</a>, arXiv:1712.06480 [math.RA], 2017.</div>
+                             
+                                 <div class=sectline>Jarib R. Acosta, Yadira Caicedo, Juan P. Poveda, José L. Ramírez, and Mark Shattuck, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL22/Shattuck/shattuck13.html">Some New Restricted n-Color Composition Functions</a>, J. Int. Seq. 22 (2019), Art. 19.6.4.</div>
+                             
+                                 <div class=sectline>Mudit Aggarwal and Samrith Ram, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL26/Ram/ram3.html">Generating Functions for Straight Polyomino Tilings of Narrow Rectangles</a>, J. Int. Seq. 26 (2023), Art. 23.1.4.</div>
+                             
+                                 <div class=sectline>Jean-Paul Allouche and Tom Johnson, <a href="https://hal.science/hal-02986050v1">Narayana's cows and delayed morphisms</a>, in G. Assayag, M. Chemillier, and C. Eloy, Troisièmes Journées d'Informatique Musicale, JIM '96, Île de Tatihou, France, 1996, pp. 2-7. [The hal link does not always work. - <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Feb 19 2025]</div>
+                             
+                                 <div class=sectline>Jean-Paul Allouche and Tom Johnson, <a href="/A000930/a000930.pdf">Narayana's cows and delayed morphisms</a>, in G. Assayag, M. Chemillier, and C. Eloy, Troisièmes Journées d'Informatique Musicale, JIM '96, Île de Tatihou, France, 1996, pp. 2-7. [Local copy with annotations and a correction from <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Feb 19 2025]</div>
+                             
+                                 <div class=sectline>Ilya Amburg, Krishna Dasaratha, Laure Flapan, Thomas Garrity, Chansoo Lee, Cornelia Mihaila, Nicholas Neumann-Chun, Sarah Peluse, and Matthew Stoffregen, <a href="https://arxiv.org/abs/1509.05239">Stern Sequences for a Family of Multidimensional Continued Fractions: TRIP-Stern Sequences</a>, arXiv:1509.05239v1 [math.CO] Sep 17 2015. See Conjecture 5.8.</div>
+                             
+                                 <div class=sectline>Andrei Asinowski, Cyril Banderier, and Valerie Roitner, <a href="https://lipn.univ-paris13.fr/~banderier/Papers/several_patterns.pdf">Generating functions for lattice paths with several forbidden patterns</a>, (2019).</div>
+                             
+                                 <div class=sectline>Bruce M. Boman, <a href="https://www.fq.math.ca/Papers1/58-5/boman.pdf">Geometric Capitulum Patterns Based on Fibonacci p-Proportions</a>, Fibonacci Quart. 58(5) (2020), 91-102.</div>
+                             
+                                 <div class=sectline>Bruce M. Boman, <a href="https://doi.org/10.1080/00150517.2025.2491987">How Does Multicellular Life Happen? Modeling Fibonacci Patterns in Biological Tissues Unveils Underlying Mechanisms</a>, Fibonacci Quarterly (September 2025). See pp. 5 (Table 1), 13-14 (Fig. 7), 17 (Fig. 8).</div>
+                             
+                                 <div class=sectline>Bruce M. Boman, Thien-Nam Dinh, Keith Decker, Brooks Emerick, Christopher Raymond, and Gilberto Schleinger, <a href="https://www.fq.math.ca/Papers1/55-5/Boman.pdf">Why do Fibonacci numbers appear in patterns of growth in nature?</a>, Fibonacci Quart., 55(5) (2017), 30-41.</div>
+                             
+                                 <div class=sectline>Eric Fernando Bravo, <a href="https://www.mathos.unios.hr/mc/index.php/mc/article/view/4733">On concatenations of Padovan and Perrin numbers</a>, Math. Commun. 28 (2023), 105-119.</div>
+                             
+                                 <div class=sectline>Russ Chamberlain, Sam Ginsburg and Chi Zhang, <a href="http://digital.library.wisc.edu/1793/61870">Generating Functions and Wilf-equivalence on Theta_k-embeddings</a>, Univ. Wisconsin, April 2012.</div>
+                             
+                                 <div class=sectline>Eunice Y. S. Chan, <a href="https://hdl.handle.net/20.500.14721/34059">A comparison of solution methods for Mandelbrot-like polynomials</a>, Masters Thesis, Univ. Western Ontario, 2016, Elect. Thesis and Diss. Repository. 4028.</div>
+                             
+                                 <div class=sectline>Eunice Y. S. Chan, <a href="https://hdl.handle.net/20.500.14721/29383">Algebraic Companions and Linearizations</a>, Ph. D. Thesis, Univ. Western Ontario (Canada, 2019) Elect. Thesis and Diss. Repository. 6414.</div>
+                             
+                                 <div class=sectline>Eunice Y. S. Chan and Robert Corless, <a href="https://doi.org/10.13001/1081-3810.3400">A new kind of companion matrix</a>, Elect. J. Linear Alg. 32 (2017), Art. 25. See p. 339.</div>
+                             
+                                 <div class=sectline>Ben Chen, Hung Viet Chu, Corbin F. Foss, Jie Luo, Steven J. Miller, Richard Ren, and Garrett Tresch, <a href="https://arxiv.org/abs/2608.18874">Counting Schreier Sets Under Neighborhood Conditions</a>, arXiv:2608.18874 [math.CO], 2026. See p. 3 (Table 2).</div>
+                             
+                                 <div class=sectline>Phyllis Chinn and Sylvia Heubach, <a href="/A005710/a005710.pdf">(1, k)-compositions</a>, Congr. Numer. 164 (2003), 183-194. [Local copy]</div>
+                             
+                                 <div class=sectline>Hùng Việt Chu, <a href="https://arxiv.org/abs/2005.10081">Various sequences from counting subsets</a>, version 2, June 2021.</div>
+                             
+                                 <div class=sectline>Johann Cigler, <a href="https://arxiv.org/abs/1912.06651">Some remarks on generalized Fibonacci and Lucas polynomials</a>, arXiv:1912.06651 [math.CO], 2019.</div>
+                             
+                                 <div class=sectline>Tony Crilly, <a href="https://www.jstor.org/stable/3620208">A supergolden rectangle</a>, Math. Gaz. 78(483) (1994), 320-325. See page 234.</div>
+                             
+                                 <div class=sectline>Tony Crilly, <a href="https://doi.org/10.1017/mag.2024.65">Narayana's integer sequence revisited</a>, Math. Gaz. 108(572) (2024), 262-269.</div>
+                             
+                                 <div class=sectline>Enrico Di Cera and Yong Kong, <a href="https://doi.org/10.1016/S0301-4622(96)02178-3">Theory of multivalent binding in one and two-dimensional lattices</a>, Biophys. Chem. 61 (1996), 107-124.</div>
+                             
+                                 <div class=sectline>Greg Dresden and Guanzhang Zhou, <a href="https://dresden.academic.wlu.edu/files/2026/08/Tilings_and_self_convolutions_AUTHORS_3.pdf">Tilings and Self-Convolutions</a>, College Math. J. 45(1) (2014). See p. 8.</div>
+                             
+                                 <div class=sectline>James East and Nicholas Ham, <a href="https://arxiv.org/abs/1811.05735">Lattice paths and submonoids of Z^2</a>, arXiv:1811.05735 [math.CO], 2018.</div>
+                             
+                                 <div class=sectline>Richard Ehrenborg, Gábor Hetyei, and Margaret Readdy, <a href="https://arxiv.org/abs/2310.06288">Catalan-Spitzer permutations</a>, arXiv:2310.06288 [math.CO], 2023. See p. 11.</div>
+                             
+                                 <div class=sectline>Larry Ericksen and Peter G. Anderson, <a href="https://www.fq.math.ca/Papers1/50-1/EricksenAnderson.pdf">Patterns in differences between rows in k-Zeckendorf arrays</a>, Fibonacci Quart. 50(1) (Feb. 2012), 11-18. - <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Jun 10 2012</div>
+                             
+                                 <div class=sectline>Mark Feinberg, <a href="https://www.fq.math.ca/Scanned/2-3/feinberg.pdf">New slants</a>, Fib. Quart. 2 (1964), 223-227.</div>
+                             
+                                 <div class=sectline>Steven Finch, <a href="https://arxiv.org/abs/2003.09458">Cantor-solus and Cantor-multus distributions</a>, arXiv:2003.09458 [math.CO], 2020.</div>
+                             
+                                 <div class=sectline>Philippe Flajolet and Robert Sedgewick, <a href="https://algo.inria.fr/flajolet/Publications/books.html">Analytic Combinatorics</a>, 2009. See page 373.</div>
+                             
+                                 <div class=sectline>Lukas Fleischer and Jeffrey Shallit, <a href="https://arxiv.org/abs/1911.12464">Words With Few Palindromes, Revisited</a>, arXiv:1911.12464 [cs.FL], 2019.</div>
+                             
+                                 <div class=sectline>Ira M. Gessel and Ji Li, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL16/Gessel/gessel6.html">Compositions and Fibonacci identities</a>, J. Int. Seq. 16 (2013), Art. 13.4.5.</div>
+                             
+                                 <div class=sectline>Philip Gibbs and Judson McCranie, <a href="https://www.researchgate.net/profile/Philip_Gibbs/publication/320980165_The_Ulam_Numbers_up_to_One_Trillion/links/5a058786aca2726b4c78588d/The-Ulam-Numbers-up-to-One-Trillion.pdf">The Ulam Numbers up to One Trillion</a>, (2017).</div>
+                             
+                                 <div class=sectline>Maria M. Gillespie, Kenneth G. Monks, and Kenneth M. Monks, <a href="https://arxiv.org/abs/1808.03573">Enumerating Anchored Permutations with Bounded Gaps</a>, arXiv:1808.03573 [math.CO], 2018.</div>
+                             
+                                 <div class=sectline>Taras Goy, <a href="https://doi.org/10.33039/ami.2018.09.001">On identities with multinomial coefficients for Fibonacci-Narayana sequence</a>, Annales Mathematicae et Informaticae 49 (2018), Eszterházy Károly Univ. Inst. Math. Informatics, 75-84.</div>
+                             
+                                 <div class=sectline>Thomas M. Green, <a href="https://www.jstor.org/stable/2687953">Recurrent sequences and Pascal's triangle</a>, Math. Mag. 41(1) (1968), 13-21.</div>
+                             
+                                 <div class=sectline>Russelle Guadalupe, <a href="https://arxiv.org/abs/2112.06187">On the 3-adic valuation of the Narayana numbers</a>, arXiv:2112.06187 [math.NT], 2021.</div>
+                             
+                                 <div class=sectline>Anish Gupta, <a href="https://arxiv.org/abs/2607.23926">Balance Constants, Majority Cycles, and the Gold Partition Conjecture through Fourteen Elements</a>, arXiv:2607.23926 [math.CO], 2026. See Proposition 3.</div>
+                             
+                                 <div class=sectline>Richard K. Guy, <a href="/A005251/a005251_1.pdf">Anyone for Twopins?</a>, in D. A. Klarner, editor, The Mathematical Gardner. Prindle, Weber and Schmidt, Boston, 1981, pp. 2-15. [Annotated scanned copy, with permission]</div>
+                             
+                                 <div class=sectline>Richard K. Guy, <a href="/A005165/a005165.pdf">The strong law of small numbers</a>, Amer. Math. Monthly 95(8) (1988), 697-712. [Annotated scanned copy]</div>
+                             
+                                 <div class=sectline>V. C. Harris and Carolyn C. Styles, <a href="https://www.fq.math.ca/Scanned/2-4/harris.pdf">A generalization of Fibonacci numbers</a>, Fib. Quart. 2 (1964) 277-289, sequence u(n,2,1).</div>
+                             
+                                 <div class=sectline>William Raymond Heinson, <a href="https://hdl.handle.net/2097/19714">Simulation studies on shape and growth kinetics for fractal aggregates in aerosol and colloidal systems</a>, Ph. D. Dissertation, Kansas State Univ., Manhattan, Kansas, 2015. See page 49.</div>
+                             
+                                 <div class=sectline>J. Hermes, <a href="https://doi.org/10.1007/BF01446684">Anzahl der Zerlegungen einer ganzen rationalen Zahl in Summanden</a>, Math. Ann., 45 (1894), 371-380.</div>
+                             
+                                 <div class=sectline>INRIA Algorithms Project, <a href="http://ecs.inria.fr/services/structure?nbr=14">Encyclopedia of Combinatorial Structures 14</a>.</div>
+                             
+                                 <div class=sectline>INRIA Algorithms Project, <a href="http://ecs.inria.fr/services/structure?nbr=376">Encyclopedia of Combinatorial Structures 376</a>.</div>
+                             
+                                 <div class=sectline>Milan Janjic, <a href="https://arxiv.org/abs/1112.2466">Recurrence Relations and Determinants</a>, arXiv preprint arXiv:1112.2466 [math.CO], 2011.</div>
+                             
+                                 <div class=sectline>Milan Janjic, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL15/Janjic/janjic42.html">Determinants and Recurrence Sequences</a>, J. Int. Seq. 15 (2012), Art. 12.3.5.</div>
+                             
+                                 <div class=sectline>Dov Jarden, <a href="/A001602/a001602.pdf">Recurring Sequences</a>, Riveon Lematematika, Jerusalem, 1966. [Annotated scanned copy] See p. 91.</div>
+                             
+                                 <div class=sectline>Tom Johnson, <a href="https://www.youtube.com/watch?v=VOS3piSMS9E">Illustrated Music 8, Narayana's Cows</a>.</div>
+                             
+                                 <div class=sectline>Balázs Keszegh, Nathan Lemons, and Dömötör Pálvölgyi, <a href="https://arxiv.org/abs/1207.4415">Online and quasi-online colorings of wedges and intervals</a>, arXiv preprint arXiv:1207.4415 [math.CO], 2012-2015.</div>
+                             
+                                 <div class=sectline>Krishnamurthy Kirthi, <a href="https://arxiv.org/abs/1509.05745">Narayana Sequences for Cryptographic Applications</a>, arXiv preprint arXiv:1509.05745 [math.NT], 2015.</div>
+                             
+                                 <div class=sectline>Martin Küttler, Maksym Planeta, Jan Bierbaum, Carsten Weinhold, Hermann Härtig, Amnon Barak, and Torsten Hoefler, <a href="https://doi.org/10.1145/3293883.3295721">Corrected trees for reliable group communication</a>, Proc. 24th Symp. Principles Prac. Parallel Prog. (PPoPP 2019), 287-299.</div>
+                             
+                                 <div class=sectline>Steven Linton, James Propp, Tom Roby, and Julian West, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL15/Roby/roby4.html">Equivalence Classes of Permutations under Various Relations Generated by Constrained Transpositions</a>, J. Int. Seq. 15 (2012), Art. 12.9.1.</div>
+                             
+                                 <div class=sectline>Kostas Manes, Aristidis Sapounakis, Ioannis Tasoulas, and Panagiotis Tsikouras, <a href="https://arxiv.org/abs/1510.01952">Equivalence classes of ballot paths modulo strings of length 2 and 3</a>, arXiv:1510.01952 [math.CO], 2015.</div>
+                             
+                                 <div class=sectline>Toufik Mansour and Mark Shattuck, <a href="https://doi.org/10.1016/j.amc.2012.12.052">Polynomials whose coefficients are generalized Tribonacci numbers</a>, Applied Math. Comp. 219(15) (Apr 01 2013), 8366-8374.</div>
+                             
+                                 <div class=sectline>Toufik Mansour and Mark Shattuck, <a href="https://arxiv.org/abs/1410.6943">A monotonicity property for generalized Fibonacci sequences</a>, arXiv preprint arXiv:1410.6943 [math.CO], 2014.</div>
+                             
+                                 <div class=sectline>Richard J. Mathar, <a href="https://arxiv.org/abs/1311.6135">Paving Rectangular Regions with Rectangular Tiles: Tatami and Non-Tatami Tilings</a>, arXiv:1311.6135 [math.CO], 2013, Table 17.</div>
+                             
+                                 <div class=sectline>Richard J. Mathar, <a href="https://arxiv.org/abs/1609.03964">Tiling n x m rectangles with 1 x 1 and s x s squares</a>, arXiv:1609.03964 [math.CO] (2016), Section 4.2.</div>
+                             
+                                 <div class=sectline>Augustine O. Munagi, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL21/Munagi/munagi10.html">Integer Compositions and Higher-Order Conjugation</a>, J. Int. Seq. 21 (2018), Art. 18.8.5.</div>
+                             
+                                 <div class=sectline>Denis Neiter and Amsha Proag, <a href="https://cs.uwaterloo.ca/journals/JIS/VOL19/Proag/proag3.html">Links Between Sums Over Paths in Bernoulli's Triangles and the Fibonacci Numbers</a>, J. Int. Seq. 19 (2016), Art. 16.8.3.</div>
+                             
+                                 <div class=sectline>John Noonan and Doron Zeilberger, <a href="https://arxiv.org/abs/math/9806036">The Goulden-Jackson Cluster Method: Extensions, Applications and Implementations</a>, arXiv:math/9806036 [math.CO], Jun 08 1998.</div>
+                             
+                                 <div class=sectline>Antonio M. Oller-Marcén, <a href="https://math.colgate.edu/~integers/j11/j11.Abstract.html">The Dying Rabbit Problem Revisited</a>, Integers 9 (2009), 129-138.</div>
+                             
+                                 <div class=sectline>Dömötör Pálvölgyi, <a href="https://domotorp.web.elte.hu/cikkek/nagydoktori_jav.pdf">Coloring Geometric Hypergraphs</a>, Ph. D. Dissertation, Hungarian Acad. Sci. (Hungary, 2023). See p. 35.</div>
+                             
+                                 <div class=sectline>Simon Plouffe, <a href="https://arxiv.org/abs/0911.4975">Approximations de séries génératrices et quelques conjectures</a>, Dissertation, Université du Québec à Montréal, 1992; arXiv:0911.4975 [math.NT], 2009.</div>
+                             
+                                 <div class=sectline>Simon Plouffe, <a href="/A000051/a000051_2.pdf">1031 Generating Functions</a>, Appendix to Thesis, Montreal, 1992.</div>
+                             
+                                 <div class=sectline>Abhishek Raj, Vadim Oganesyan, and Antonello Scardicchio, <a href="https://arxiv.org/abs/2412.05231">A kinetically constrained model exhibiting non-linear diffusion and jamming</a>, arXiv:2412.05231 [cond-mat.stat-mech], 2024. See p. 8.</div>
+                             
+                                 <div class=sectline>Narad Rampersad and Max Wiebe, <a href="https://math.colgate.edu/~integers/y73/y73.pdf">Sums of products of binomial coefficients mod 2 and 2-regular sequences</a>, Integers 24 (2024), Art. A73. See p. 9.</div>
+                             
+                                 <div class=sectline>Milan Randic, Daniel Morales, and Oswaldo Araujo, <a href="https://web.archive.org/web/20240723090524/https://www.emis.de/journals/DM/v16-2/art3.pdf">Higher-order Lucas numbers</a>, Divulgaciones Matematicas 6(2) (2008), 275-283.</div>
+                             
+                                 <div class=sectline>Mario Raso and Daniele Venturi, <a href="https://doi.org/10.1515/jmc-2024-0033">On integer sequences in cryptography</a>, J. Math. Cryptol. 20(1) (2026), Art. 20240033.</div>
+                             
+                                 <div class=sectline>Frank Ruskey and Jennifer Woodcock, <a href="https://doi.org/10.37236/215">Counting Fixed-Height Tatami Tilings</a>, Elect. J. Comb 16(1) (2009), Paper R126, 20 pages.</div>
+                             
+                                 <div class=sectline>Jeffrey Shallit, <a href="https://arxiv.org/abs/2503.01026">The Narayana Morphism and Related Words</a>, arXiv:2503.01026 [math.CO], 2025.</div>
+                             
+                                 <div class=sectline>Torsten Sillke, <a href="https://www.math.uni-bielefeld.de/~sillke/SEQUENCES/series001">The binary form of Conway's Sequence</a>.</div>
+                             
+                                 <div class=sectline>Parmanand Singh, <a href="https://archive.org/details/ganitakaumudinarayanapanditach113ed.parmanandsingh_680_X/page/n53/mode/2up">The Ganita Kaumudi of Narayana Pandita</a>, Ganita-Bharati 20(1-4) (1998), 25-82. See pp. 79-80.</div>
+                             
+                                 <div class=sectline>Víctor F. Sirvent, <a href="https://doi.org/10.1051/ita/2026034">Root structure of the Littlewood polynomials x^k - x^(k-1) - .. - x^r + x^(r-1) + .. + x + 1: Cyclotomic factors and Salem property</a>, RAIRO-Theor. Inf. Appl. 60 (2026), Art. 34. See p. 4.</div>
+                             
+                                 <div class=sectline>Zdzisław Skupień, <a href="https://doi.org/10.1016/j.disc.2008.11.003">Sparse Hamiltonian 2-decompositions together with exact count of numerous Hamiltonian cycles</a>, Discr. Math. 309 (2009), 6382-6390. - <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Feb 12 2010</div>
+                             
+                                 <div class=sectline>Antonín Slavík and Marie Vestenická, <a href="https://www.karlin.mff.cuni.cz/~slavik/papers/tribonacci-identities.pdf">Through the Tiling Glass: Tribonacci Identities</a>, Univ. Karlova (Czechia, 2026). See p. 11.</div>
+                             
+                                 <div class=sectline>Yüksel Soykan, <a href="https://doi.org/10.34198/ejms.15425.605638">On Generalized co-Narayana Numbers</a>, Earthline J. Math. Sci. 15(4) (2025), 605-638. See p. 607.</div>
+                             
+                                 <div class=sectline>Krzysztof Strasburger, <a href="https://doi.org/10.1063/1.4953677">The order of three lowest-energy states of the six-electron harmonium at small force constant</a>, The J. Chem. Phys. 144 (2016), Art. 234304.</div>
+                             
+                                 <div class=sectline>Krzysztof Strasburger, <a href="https://arxiv.org/abs/1903.06051">Explicitly correlated wavefunctions of the ground state and the lowest 5-tuple state of the carbon atom</a>, arXiv:1903.06051 [physics.chem-ph], 2019.</div>
+                             
+                                 <div class=sectline>Krzysztof Strasburger, <a href="https://arxiv.org/abs/2009.08723">Energy difference between the lowest doublet and quartet states of the boron atom</a>, arXiv:2009.08723 [physics.chem-ph], 2020.</div>
+                             
+                                 <div class=sectline>Liam Taylor-West, <a href="https://doi.org/10.24379/RCM.00002347">Modularity, technology, and geometry in compositional practice: a portfolio of original compositions</a>, D. Mus. dissertation, Royal College of Music (London, England 2023), p. 56.</div>
+                             
+                                 <div class=sectline>Pagdame Tiebekabe and Kouèssi Norbert Adédji, <a href="https://arxiv.org/abs/2304.00773">Narayana's cows numbers which are concatenations of three repdigits in base Rho</a>, arXiv:2304.00773 [math.NT], 2023.</div>
+                             
+                                 <div class=sectline>Eric Weisstein's World of Mathematics, <a href="https://mathworld.wolfram.com/NarayanaCowSequence.html">Narayana Cow Sequence</a>.</div>
+                             
+                                 <div class=sectline>Erv Wilson, <a href="https://web.archive.org/web/20230320120100/https://anaphoria.com/meruone.pdf">The Scales of Mt. Meru</a>, 1993.</div>
+                             
+                                 <div class=sectline><a href="/index/Rec#order_03">Index entries for linear recurrences with constant coefficients</a>, signature (1,0,1).</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>FORMULA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>G.f.: 1/(1-x-x^3). - <a href="/wiki/User:Simon_Plouffe">Simon Plouffe</a> in his 1992 dissertation</div>
+                             
+                                 <div class=sectline>a(n) = Sum_{i=0..floor(n/3)} binomial(n-2*i, i).</div>
+                             
+                                 <div class=sectline>a(n) = floor(d*c^n + 1/2) where c is the real root of x^3-x^2-1 and d is the real root of 31*x^3-31*x^2+9*x-1 (c = 1.465571... = <a href="/A092526" title="Decimal expansion of (2/3)*cos( (1/3)*arccos(29/2) ) + 1/3, the real root of x^3 - x^2 - 1.">A092526</a> and d = 0.611491991950812...). - <a href="/wiki/User:Benoit_Cloitre">Benoit Cloitre</a>, Nov 30 2002</div>
+                             
+                                 <div class=sectline>a(n) = Sum_{k=0..n} binomial(floor((n+2k-2)/3), k). - <a href="/wiki/User:Paul_Barry">Paul Barry</a>, Jul 06 2004</div>
+                             
+                                 <div class=sectline>a(n) = Sum_{k=0..n} binomial(k, floor((n-k)/2))(1+(-1)^(n-k))/2. - <a href="/wiki/User:Paul_Barry">Paul Barry</a>, Jan 12 2006</div>
+                             
+                                 <div class=sectline>a(n) = Sum_{k=0..n} binomial((n+2k)/3,(n-k)/3)*(2*cos(2*Pi*(n-k)/3)+1)/3. - <a href="/wiki/User:Paul_Barry">Paul Barry</a>, Dec 15 2006</div>
+                             
+                                 <div class=sectline>a(n) = term (1,1) in matrix [1,1,0; 0,0,1; 1,0,0]^n. - <a href="/wiki/User:Alois_P._Heinz">Alois P. Heinz</a>, Jun 20 2008</div>
+                             
+                                 <div class=sectline>G.f.: exp( Sum_{n&gt;=1} ((1+sqrt(1+4*x))^n + (1-sqrt(1+4*x))^n)*(x/2)^n/n ).</div>
+                             
+                                 <div class=sectline>Logarithmic derivative equals <a href="/A001609" title="a(1) = a(2) = 1, a(3) = 4; thereafter a(n) = a(n-1) + a(n-3).">A001609</a>. - <a href="/wiki/User:Paul_D._Hanna">Paul D. Hanna</a>, Oct 08 2009</div>
+                             
+                                 <div class=sectline>INVERT transform of (1,0,0,1,0,0,1,0,0,1,...) = (1, 1, 1, 2, 3, 4, 6, ...); but INVERT transform of (1,0,1,0,0,0,...) = (1, 1, 2, 3, 4, 6, ...). - <a href="/wiki/User:Gary_W._Adamson">Gary W. Adamson</a>, Jul 05 2012</div>
+                             
+                                 <div class=sectline>G.f.: 1/(G(0)-x) where G(k) = 1 - x^2/(1 - x^2/(x^2 - 1/G(k+1) )); (continued fraction). - <a href="/wiki/User:Sergei_N._Gladkovskii">Sergei N. Gladkovskii</a>, Dec 16 2012</div>
+                             
+                                 <div class=sectline>G.f.: 1 + x/(G(0)-x) where G(k) = 1 - x^2*(2*k^2 + 3*k +2) + x^2*(k+1)^2*(1 - x^2*(k^2 + 3*k +2))/G(k+1); (continued fraction). - <a href="/wiki/User:Sergei_N._Gladkovskii">Sergei N. Gladkovskii</a>, Dec 27 2012</div>
+                             
+                                 <div class=sectline>a(2*n) = <a href="/A002478" title="Bisection of A000930.">A002478</a>(n), a(2*n+1) = <a href="/A141015" title="a(0) = 0, a(1) = 1, a(2) = 2; for n &gt; 2, a(n) = a(n-1) + 2*a(n-2) + a(n-3).">A141015</a>(n+1), a(3*n) = <a href="/A052544" title="Expansion of (1-x)^2/(1 - 4*x + 3*x^2 - x^3).">A052544</a>(n), a(3*n+1) = <a href="/A124820" title="Expansion of (1-x)/(1-4*x+3*x^2-x^3).">A124820</a>(n), a(3*n+2) = <a href="/A052529" title="Expansion of (1-x)^3/(1 - 4*x + 3*x^2 - x^3).">A052529</a>(n+1). - <a href="/wiki/User:Johannes_W._Meijer">Johannes W. Meijer</a>, Jul 21 2013, corrected by <a href="/wiki/User:Greg_Dresden">Greg Dresden</a>, Jul 06 2020</div>
+                             
+                                 <div class=sectline>G.f.: Q(0)/2, where Q(k) = 1 + 1/(1 - x*(4*k+1 + x^2)/( x*(4*k+3 + x^2) + 1/Q(k+1) )); (continued fraction). - <a href="/wiki/User:Sergei_N._Gladkovskii">Sergei N. Gladkovskii</a>, Sep 08 2013</div>
+                             
+                                 <div class=sectline>a(n) = v1*w1^n+v3*w2^n+v2*w3^n, where v1,2,3 are the roots of (-1+9*x-31*x^2+31*x^3): [v1=0.6114919920, v2=0.1942540040 - 0.1225496913*I, v3=conjugate(v2)] and w1,2,3 are the roots of (-1-x^2+x^3): [w1=1.4655712319, w2=-0.2327856159 - 0.7925519925*I, w3=conjugate(w2)]. - <a href="/wiki/User:Gerry_Martens">Gerry Martens</a>, Jun 27 2015</div>
+                             
+                                 <div class=sectline>a(n) = (6*<a href="/A001609" title="a(1) = a(2) = 1, a(3) = 4; thereafter a(n) = a(n-1) + a(n-3).">A001609</a>(n+3) + <a href="/A001609" title="a(1) = a(2) = 1, a(3) = 4; thereafter a(n) = a(n-1) + a(n-3).">A001609</a>(n-7))/31 for n&gt;=7. - <a href="/wiki/User:Areebah_Mahdia">Areebah Mahdia</a>, Jun 07 2020</div>
+                             
+                                 <div class=sectline>a(n+6)^2 + a(n+1)^2 + a(n)^2 = a(n+5)^2 + a(n+4)^2 + 3*a(n+3)^2 + a(n+2)^2. - <a href="/wiki/User:Greg_Dresden">Greg Dresden</a>, Jul 07 2021</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXAMPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>The number of compositions of 11 without any 1's and 2's is a(11-3) = a(8) = 13. The compositions are (11), (8,3), (3,8), (7,4), (4,7), (6,5), (5,6), (5,3,3), (3,5,3), (3,3,5), (4,4,3), (4,3,4), (3,4,4). - <a href="/wiki/User:Gregory_L._Simay">Gregory L. Simay</a>, Jul 12 2016</div>
+                             
+                                 <div class=sectline>The compositions from the above example may be mapped to the a(8) compositions of 8 into 1's and 3's using this (more generally applicable) method: replace all numbers greater than 3 with a 3 followed by 1's to make the same total, then remove the initial 3 from the composition. Maintaining the example's order, they become (1,1,1,1,1,1,1,1), (1,1,1,1,1,3), (3,1,1,1,1,1), (1,1,1,1,3,1), (1,3,1,1,1,1), (1,1,1,3,1,1), (1,1,3,1,1,1), (1,1,3,3), (3,1,1,3), (3,3,1,1), (1,3,1,3), (1,3,3,1), (3,1,3,1). - <a href="/wiki/User:Peter_Munn">Peter Munn</a>, May 31 2017</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MAPLE</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>f := proc(r) local t1, i; t1 := []; for i from 1 to r do t1 := [op(t1), 0]; od: for i from 1 to r+1 do t1 := [op(t1), 1]; od: for i from 2*r+2 to 50 do t1 := [op(t1), t1[i-1]+t1[i-1-r]]; od: t1; end; # set r = order</div>
+                             
+                                 <div class=sectline># Alternative:</div>
+                             
+                                 <div class=sectline>with(combstruct): SeqSetU := [S, {S=Sequence(U), U=Set(Z, card &gt; 2)}, unlabeled]: seq(count(SeqSetU, size=j), j=3..40); # <a href="/wiki/User:Zerinvary_Lajos">Zerinvary Lajos</a>, Oct 10 2006</div>
+                             
+                                 <div class=sectline># Alternative:</div>
+                             
+                                 <div class=sectline><a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a> := proc(n)</div>
+                             
+                                 <div class=sectline>    add(binomial(n-2*k, k), k=0..floor(n/3)) ;</div>
+                             
+                                 <div class=sectline>end proc: # <a href="/wiki/User:Zerinvary_Lajos">Zerinvary Lajos</a>, Apr 03 2007</div>
+                             
+                                 <div class=sectline># Alternative:</div>
+                             
+                                 <div class=sectline>a:= n-&gt; (&lt;&lt;1|1|0&gt;, &lt;0|0|1&gt;, &lt;1|0|0&gt;&gt;^n)[1, 1]:</div>
+                             
+                                 <div class=sectline>seq(a(n), n=0..50); # <a href="/wiki/User:Alois_P._Heinz">Alois P. Heinz</a>, Jun 20 2008</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>MATHEMATICA</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>a[0] = 1; a[1] = a[2] = 1; a[n_] := a[n] = a[n - 1] + a[n - 3]; Table[ a[n], {n, 0, 40} ]</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>CoefficientList[Series[1/(1 - x - x^3), {x, 0, 45}], x] (* <a href="/wiki/User:Zerinvary_Lajos">Zerinvary Lajos</a>, Mar 22 2007 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>LinearRecurrence[{1, 0, 1}, {1, 1, 1}, 80] (* <a href="/wiki/User:Vladimir_Joseph_Stephan_Orlovsky">Vladimir Joseph Stephan Orlovsky</a>, Feb 11 2012 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>a[n_] := HypergeometricPFQ[{(1 - n)/3, (2 - n)/3, -n/3}, {(1 - n)/ 2, -n/2}, -27/4]; Table[a[n], {n, 0, 43}] (* <a href="/wiki/User:Jean-François_Alcover">Jean-François Alcover</a>, Feb 26 2013 *)</div>
+                             
+                                 <div class=sectline>(* Alternative: *)</div>
+                             
+                                 <div class=sectline>Table[-RootSum[1 + #^2 - #^3 &amp;, 3 #^(n + 2) - 11 #^(n + 3) + 2 #^(n + 4) &amp;]/31, {n, 20}] (* <a href="/wiki/User:Eric_W._Weisstein">Eric W. Weisstein</a>, Feb 14 2025 *)</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>PROG</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>(PARI) a(n)=polcoeff(exp(sum(m=1, n, ((1+sqrt(1+4*x))^m + (1-sqrt(1+4*x))^m)*(x/2)^m/m)+x*O(x^n)), n) \\ <a href="/wiki/User:Paul_D._Hanna">Paul D. Hanna</a>, Oct 08 2009</div>
+                             
+                                 <div class=sectline>(PARI) x='x+O('x^66); Vec(1/(1-(x+x^3))) \\ <a href="/wiki/User:Joerg_Arndt">Joerg Arndt</a>, May 24 2011</div>
+                             
+                                 <div class=sectline>(PARI) a(n)=([0, 1, 0; 0, 0, 1; 1, 0, 1]^n*[1; 1; 1])[1, 1] \\ <a href="/wiki/User:Charles_R_Greathouse_IV">Charles R Greathouse IV</a>, Feb 26 2017</div>
+                             
+                                 <div class=sectline>(Maxima) makelist(sum(binomial(n-2*k, k), k, 0, n/3), n, 0, 18); /* <a href="/wiki/User:Emanuele_Munarini">Emanuele Munarini</a>, May 24 2011 */</div>
+                             
+                                 <div class=sectline>(Haskell)</div>
+                             
+                                 <div class=sectline>a000930 n = a000930_list !! n</div>
+                             
+                                 <div class=sectline>a000930_list = 1 : 1 : 1 : zipWith (+) a000930_list (drop 2 a000930_list)</div>
+                             
+                                 <div class=sectline>-- <a href="/wiki/User:Reinhard_Zumkeller">Reinhard Zumkeller</a>, Sep 25 2011</div>
+                             
+                                 <div class=sectline>(Magma) [1, 1] cat [ n le 3 select n else Self(n-1)+Self(n-3): n in [1..50] ]; // <a href="/wiki/User:Vincenzo_Librandi">Vincenzo Librandi</a>, Apr 25 2015</div>
+                             
+                                 <div class=sectline>(GAP) a:=[1, 1, 1];; for n in [4..50] do a[n]:=a[n-1]+a[n-3]; od; a; # <a href="/wiki/User:Muniru_A_Asiru">Muniru A Asiru</a>, Aug 13 2018</div>
+                             
+                                 <div class=sectline>(Python)</div>
+                             
+                                 <div class=sectline>from itertools import islice</div>
+                             
+                                 <div class=sectline>def <a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a>_gen(): # generator of terms</div>
+                             
+                                 <div class=sectline>    blist = [1]*3</div>
+                             
+                                 <div class=sectline>    while True:</div>
+                             
+                                 <div class=sectline>        yield blist[0]</div>
+                             
+                                 <div class=sectline>        blist = blist[1:]+[blist[0]+blist[2]]</div>
+                             
+                                 <div class=sectline><a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a>_list = list(islice(<a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a>_gen(), 30)) # <a href="/wiki/User:Chai_Wah_Wu">Chai Wah Wu</a>, Feb 04 2022</div>
+                             
+                                 <div class=sectline>(SageMath)</div>
+                             
+                                 <div class=sectline>@CachedFunction</div>
+                             
+                                 <div class=sectline>def a(n): # <a href="/A000930" title="Narayana's cows sequence: a(0) = a(1) = a(2) = 1; thereafter a(n) = a(n-1) + a(n-3).">A000930</a></div>
+                             
+                                 <div class=sectline>    if (n&lt;3): return 1</div>
+                             
+                                 <div class=sectline>    else: return a(n-1) + a(n-3)</div>
+                             
+                                 <div class=sectline>[a(n) for n in (0..80)] # <a href="/wiki/User:G._C._Greubel">G. C. Greubel</a>, Jul 29 2022</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                     
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>CROSSREFS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>For Lamé sequences of orders 1 through 9 see <a href="/A000045" title="Fibonacci numbers: F(n) = F(n-1) + F(n-2) with F(0) = 0 and F(1) = 1.">A000045</a>, this sequence, and <a href="/A017898" title="Expansion of (1-x)/(1-x-x^4).">A017898</a> - <a href="/A017904" title="Expansion of 1/(1 - x^10 - x^11 - ...).">A017904</a>.</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A000073" title="Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) for n &gt;= 3 with a(0) = a(1) = 0 and a(2) = 1.">A000073</a>, <a href="/A000213" title="Tribonacci numbers: a(n) = a(n-1) + a(n-2) + a(n-3) with a(0)=a(1)=a(2)=1.">A000213</a>, <a href="/A048715" title="Binary expansion matches (100(0)*)*(0|1|10)?; or, Zeckendorf-like expansion of n using recurrence f(n) = f(n-1) + f(n-3).">A048715</a>, <a href="/A069241" title="Number of Hamiltonian paths in the graph on n vertices {1,...,n}, with i adjacent to j iff |i-j| &lt;= 2.">A069241</a>, <a href="/A092526" title="Decimal expansion of (2/3)*cos( (1/3)*arccos(29/2) ) + 1/3, the real root of x^3 - x^2 - 1.">A092526</a>, <a href="/A170954" title="Indices k such that A000930(k) is prime.">A170954</a>.</div>
+                             
+                                 <div class=sectline>See also <a href="/A000079" title="Powers of 2: a(n) = 2^n.">A000079</a>, <a href="/A003269" title="a(n) = a(n-1) + a(n-4) with a(0) = 0, a(1) = a(2) = a(3) = 1.">A003269</a>, <a href="/A003520" title="a(n) = a(n-1) + a(n-5); a(0) = ... = a(4) = 1.">A003520</a>, <a href="/A005708" title="a(n) = a(n-1) + a(n-6), with a(i) = 1 for i = 0..5.">A005708</a>, <a href="/A005709" title="a(n) = a(n-1) + a(n-7), with a(i) = 1 for i = 0..6.">A005709</a>, <a href="/A005710" title="a(n) = a(n-1) + a(n-8), with a(i) = 1 for i = 0..7.">A005710</a>.</div>
+                             
+                                 <div class=sectline>Essentially the same as <a href="/A068921" title="Number of ways to tile a 2 X n room with 1 X 2 Tatami mats. At most 3 Tatami mats may meet at a point.">A068921</a> and <a href="/A078012" title="a(n) = a(n-1) + a(n-3) for n &gt;= 3, with a(0) = 1, a(1) = a(2) = 0. This recurrence can also be used to define a(n) for n &lt; 0.">A078012</a>.</div>
+                             
+                                 <div class=sectline>See also <a href="/A001609" title="a(1) = a(2) = 1, a(3) = 4; thereafter a(n) = a(n-1) + a(n-3).">A001609</a>, <a href="/A145580" title="Eigentriangle, row sums = A000930.">A145580</a>, <a href="/A179070" title="a(1)=a(2)=a(3)=1, a(4)=3; thereafter a(n) = a(n-1) + a(n-3).">A179070</a>, <a href="/A214551" title="Reed Kelly's sequence: a(n) = (a(n-1) + a(n-3))/gcd(a(n-1), a(n-3)) with a(0) = a(1) = a(2) = 1.">A214551</a> (same rule except divide by GCD).</div>
+                             
+                                 <div class=sectline><a href="/A271901" title="Length of period of Narayana sequence A000930 modulo n-th prime.">A271901</a> and <a href="/A271953" title="a(n) is the period of A000930 modulo n.">A271953</a> give the period of this sequence mod n.</div>
+                             
+                                 <div class=sectline>Cf. <a href="/A007318" title="Pascal's triangle read by rows: C(n,k) = binomial(n,k) = n!/(k!*(n-k)!), 0 &lt;= k &lt;= n.">A007318</a>, <a href="/A060576" title="a(n) = 1 except for a(1) = 0.">A060576</a>, <a href="/A102547" title="Triangle read by rows, formed from antidiagonals of the antidiagonals (A011973) of Pascal's triangle (A007318).">A102547</a>, <a href="/A277627" title="Square array read by antidiagonals downwards: T(n,k), n&gt;=0, k&gt;=0, in which column 0 is equal to A057427: 0, 1, 1, 1, ..., an...">A277627</a>, <a href="/A289207" title="a(n) = max(0, n-2).">A289207</a>.</div>
+                             
+                                 <div class=sectline><a href="/A120562" title="Sum of binomial coefficients binomial(i+j, i) modulo 2 over all pairs (i,j) of positive integers satisfying 3i+j=n.">A120562</a> has the same recurrence for odd n.</div>
+                             
+                                 <div class=sectline>Sequence in context: <a href="/A159848" title="a(n+1) = a(n) + greatest previous term whose binary representation is contained in that of a(n); with a(1)=1, a(2)=2.">A159848</a> <a href="/A017826" title="Expansion of 1/(1-x^3-x^4-x^5-x^6-x^7-x^8-x^9-x^10-x^11-x^12-x^13).">A017826</a> <a href="/A068921" title="Number of ways to tile a 2 X n room with 1 X 2 Tatami mats. At most 3 Tatami mats may meet at a point.">A068921</a> * <a href="/A078012" title="a(n) = a(n-1) + a(n-3) for n &gt;= 3, with a(0) = 1, a(1) = a(2) = 0. This recurrence can also be used to define a(n) for n &lt; 0.">A078012</a> <a href="/A135851" title="a(n) =  n-1, if n &lt;= 2, otherwise A107458(n-1) + A107458(n-2).">A135851</a> <a href="/A199804" title="G.f.: 1/(1+x+x^3).">A199804</a></div>
+                             
+                                 <div class=sectline>Adjacent sequences:  <a href="/A000927" title="&quot;First factor&quot; (or relative class number) h- for cyclotomic field Q( exp(2 Pi / prime(n)) ).">A000927</a> <a href="/A000928" title="Irregular primes: primes p such that at least one of the numerators of the Bernoulli numbers B_2, B_4, ..., B_{p-3} (A000367...">A000928</a> <a href="/A000929" title="Dimension of the n-th graded piece of the mod-2 Steenrod algebra A_2.">A000929</a> * <a href="/A000931" title="Padovan sequence (or Padovan numbers): a(n) = a(n-2) + a(n-3) with a(0) = 1, a(1) = a(2) = 0.">A000931</a> <a href="/A000932" title="a(n) = a(n-1) + n*a(n-2); a(0) = a(1) = 1.">A000932</a> <a href="/A000933" title="Genus of complete graph on n nodes.">A000933</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>KEYWORD</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><span title="a sequence of nonnegative numbers">nonn</span>,<span title="it is very easy to produce terms of sequence">easy</span>,<span title="an exceptionally nice sequence">nice</span></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>AUTHOR</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline><a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a></div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>EXTENSIONS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>Name expanded by <a href="/wiki/User:N._J._A._Sloane">N. J. A. Sloane</a>, Sep 07 2012</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+            
+                 
+                 
+                 
+                 
+                     <div class=section>
+                         <div class=sectname>STATUS</div>
+                         <div class=sectbody>
+                             
+                                 <div class=sectline>approved</div>
+                             
+                         </div>
+                     </div>
+                 
+            
+        
+
+        
+    </div>
+
+        
+        <div class=space10></div>
+    </div>
+
+    </div></div>
+
+    <p>
+
+    <div class=footerpad></div>
+    <div class=footer>
+    <center>
+    <div class=bottom>
+    <div class=linksbar>
+      <a href="/">Lookup</a>
+      <a href="/wiki/Welcome"><font color="red">Welcome</font></a>
+      <a href="/wiki/Main_Page"><font color="red">Wiki</font></a>
+      <a href="/account">Register</a>
+      
+      <a href="/play.html">Music</a>
+      <a href="/plot2.html">Plot 2</a>
+      <a href="/demo1.html">Demos</a>
+      <a href="/wiki/Index_to_OEIS">Index</a>
+      <a href="/webcam">WebCam</a>
+      <a href="/Submit.html">Contribute</a>
+      <a href="/eishelp2.html">Format</a>
+      <a href="/wiki/Style_Sheet">Style Sheet</a>
+      <a href="/transforms.html">Transforms</a>
+      <a href="/ol.html">Superseeker</a>
+      <a href="/recent">Recents</a>
+    </div>
+    <div class=linksbar>
+      <a href="/community.html">The OEIS Community</a>
+    </div>
+    <div class=linksbar>
+      Maintained by <a href="http://oeisf.org">The OEIS Foundation Inc.</a>
+    </div>
+
+    <div class=dbinfo>Last modified December 21 17:29 EST 2026.  Contains 403040 sequences.</div>
+    <div class=legal>
+    <a href="/wiki/Legal_Documents">License Agreements, Terms of Use, Privacy Policy</a>
+    </div>
+
+    </div>
+    </center>
+    </div>
+  <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6da56be39021ba5',t:'MTc5Nzg5MjMwNQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6da56be39021ba5',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

@@ -26,3 +26,18 @@ SPDX-FileCopyrightText = [
     "2026 MathOpenTools",
 ]
 SPDX-License-Identifier = "MIT"
+
+# Saved copies of OEIS entries for the offline tests: their content is
+# The OEIS Foundation's, under CC BY-SA 4.0 (https://oeis.org/LICENSE)
+[[annotations]]
+path = ["tests/testthat/fixtures/A*.html", "tests/testthat/fixtures/A*.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "The OEIS Foundation Inc."
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+# Minimal home pages written for the tests of OEIS_total_sequences
+[[annotations]]
+path = ["tests/testthat/fixtures/home*.html"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Enrique Pérez Herrero"
+SPDX-License-Identifier = "MIT"

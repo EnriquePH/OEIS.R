@@ -6,6 +6,16 @@
   for the files that cannot carry one, and `reuse lint` in CI. The old
   file headers that said GPL-3 were wrong: the package has always been
   MIT, as `DESCRIPTION` says.
+* `OEIS_comments()`, `OEIS_example()`, `OEIS_formula()`, `OEIS_links()` and
+  `OEIS_mathematica()` on an `OEIS_xml` page no longer fail with
+  "incorrect number of dimensions" when the section has a single line
+  (`OEIS_links()` failed always).
+* `OEIS_seqs_in_context()` and `OEIS_seqs_adjacent()` on an
+  `OEIS_internal` object read the sequence page: they failed with "no
+  applicable method" (the internal format has no such lines).
+* Offline tests on saved copies of A000930 and A105805
+  (`tests/testthat/fixtures`, CC BY-SA 4.0): coverage from 68 % to 97 %,
+  and the tests no longer depend on oeis.org being reachable.
 
 # OEIS.R 0.2.0
 
