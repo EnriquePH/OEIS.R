@@ -60,7 +60,7 @@ author_list <- function(x) {
 #' @references
 #' * [BibTeX Format Description](http://www.bibtex.org/Format/)
 #' * [BibTeX AUTOMATIC OEIS CITATIONS](http://psychedelic-geometry.blogspot.com.es/2010/02/bibtex-automatic-oeis-citations.html)
-#' * [Mathematica OEIS Package](https://github.com/Psychedelic-Geometry/OEIS-Mathematica/wiki)
+#' * [Mathematica OEIS Package](https://github.com/MathOpenTools/OEIS-Mathematica)
 #' * [Wikipedia: BibTex](https://en.wikipedia.org/wiki/BibTeX)
 #' * [Referencing a Particular
 #'   Sequence](https://oeis.org/wiki/Welcome#reference)

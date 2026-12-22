@@ -51,7 +51,7 @@ print(bref, style = "citation")
 \itemize{
 \item \href{http://www.bibtex.org/Format/}{BibTeX Format Description}
 \item \href{http://psychedelic-geometry.blogspot.com.es/2010/02/bibtex-automatic-oeis-citations.html}{BibTeX AUTOMATIC OEIS CITATIONS}
-\item \href{https://github.com/Psychedelic-Geometry/OEIS-Mathematica/wiki}{Mathematica OEIS Package}
+\item \href{https://github.com/MathOpenTools/OEIS-Mathematica}{Mathematica OEIS Package}
 \item \href{https://en.wikipedia.org/wiki/BibTeX}{Wikipedia: BibTex}
 \item \href{https://oeis.org/wiki/Welcome#reference}{Referencing a Particular Sequence}
 }

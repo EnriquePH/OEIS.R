@@ -20,7 +20,7 @@ jobs:
       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
       R_KEEP_PKG_SOURCE: yes
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
 
       # REUSE 3.3: every file has its licence and copyright. Before the
       # check, which leaves its output (check/) in the working tree.
